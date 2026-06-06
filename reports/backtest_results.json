@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-05-13T08:25:16.443274+00:00",
+  "strategies": [
+    "macro_regime_taa",
+    "volatility_managed_multi_asset",
+    "cross_asset_momentum_v3"
+  ],
+  "results": {
+    "macro_regime_taa": {
+      "strategy": "macro_regime_taa",
+      "start": "2018-01-02",
+      "end": "2026-05-12",
+      "in_sample": {
+        "sharpe": 0.404,
+        "annual_return": 0.0394,
+        "max_drawdown": -0.2389,
+        "win_rate": 0.519,
+        "n_days": 1761
+      },
+      "out_of_sample": {
+        "sharpe": 0.962,
+        "annual_return": 0.1135,
+        "max_drawdown": -0.1074,
+        "win_rate": 0.559,
+        "n_days": 340
+      },
+      "walk_forward": [
+        {
+          "window": "2018-2020",
+          "sharpe": -0.484,
+          "annual_return": -0.0508,
+          "max_drawdown": -0.1916,
+          "win_rate": 0.503,
+          "n_days": 587
+        },
+        {
+          "window": "2020-2022",
+          "sharpe": 0.772,
+          "annual_return": 0.0909,
+          "max_drawdown": -0.1568,
+          "win_rate": 0.536,
+          "n_days": 588
+        },
+        {
+          "window": "2022-2024",
+          "sharpe": 0.785,
+          "annual_return": 0.0842,
+          "max_drawdown": -0.0986,
+          "win_rate": 0.518,
+          "n_days": 587
+        }
+      ],
+      "latest_weights": {
+        "SPY": 0.255441,
+        "QQQ": 0.306023,
+        "IWM": 0.338536
+      },
+      "gate_passed": true,
+      "gate_reasons": []
+    },
+    "volatility_managed_multi_asset": {
+      "strategy": "volatility_managed_multi_asset",
+      "start": "2018-01-02",
+      "end": "2026-05-12",
+      "in_sample": {
+        "sharpe": 0.332,
+        "annual_return": 0.0223,
+        "max_drawdown": -0.1171,
+        "win_rate": 0.512,
+        "n_days": 1761
+      },
+      "out_of_sample": {
+        "sharpe": 1.264,
+        "annual_return": 0.086,
+        "max_drawdown": -0.0576,
+        "win_rate": 0.559,
+        "n_days": 340
+      },
+      "walk_forward": [
+        {
+          "window": "2018-2020",
+          "sharpe": -0.348,
+          "annual_return": -0.0199,
+          "max_drawdown": -0.1082,
+          "win_rate": 0.487,
+          "n_days": 587
+        },
+        {
+          "window": "2020-2022",
+          "sharpe": 0.311,
+          "annual_return": 0.0209,
+          "max_drawdown": -0.0882,
+          "win_rate": 0.522,
+          "n_days": 588
+        },
+        {
+          "window": "2022-2024",
+          "sharpe": 0.74,
+          "annual_return": 0.0649,
+          "max_drawdown": -0.0721,
+          "win_rate": 0.526,
+          "n_days": 587
+        }
+      ],
+      "latest_weights": {
+        "DBC": 0.4
+      },
+      "gate_passed": true,
+      "gate_reasons": []
+    },
+    "cross_asset_momentum_v3": {
+      "strategy": "cross_asset_momentum_v3",
+      "start": "2017-01-03",
+      "end": "2026-05-12",
+      "in_sample": {
+        "sharpe": 0.528,
+        "annual_return": 0.0445,
+        "max_drawdown": -0.1645,
+        "win_rate": 0.531,
+        "n_days": 2012
+      },
+      "out_of_sample": {
+        "sharpe": 2.365,
+        "annual_return": 0.2812,
+        "max_drawdown": -0.0774,
+        "win_rate": 0.624,
+        "n_days": 340
+      },
+      "walk_forward": [
+        {
+          "window": "2017-2019",
+          "sharpe": 0.161,
+          "annual_return": 0.0079,
+          "max_drawdown": -0.1645,
+          "win_rate": 0.502,
+          "n_days": 671
+        },
+        {
+          "window": "2019-2022",
+          "sharpe": 0.935,
+          "annual_return": 0.1012,
+          "max_drawdown": -0.1495,
+          "win_rate": 0.574,
+          "n_days": 673
+        },
+        {
+          "window": "2022-2024",
+          "sharpe": 0.328,
+          "annual_return": 0.0266,
+          "max_drawdown": -0.1255,
+          "win_rate": 0.518,
+          "n_days": 670
+        }
+      ],
+      "latest_weights": {
+        "SPY": 0.3,
+        "GLD": 0.3,
+        "DBC": 0.3
+      },
+      "gate_passed": true,
+      "gate_reasons": []
+    }
+  }
+}
